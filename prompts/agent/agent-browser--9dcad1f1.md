@@ -2,9 +2,9 @@
 title: "Agent Browser"
 type: "agent"
 tags: ["kit","agent","agent-browser","browser cli","headless browser cli","dogfood site","web vitals cli","browser automation codex"]
-model_hint: "claude-sonnet-4-6"
+model_hint: "claude-sonnet-5-5"
 author: "Lior Feldman"
-updated_at: "2026-10-26T19:55:11.577412+00:00"
+updated_at: "2026-12-17T07:10:24.622212+00:00"
 id: "9dcad1f1-d192-458d-ac2c-f9c37d7a52e2"
 ---
 

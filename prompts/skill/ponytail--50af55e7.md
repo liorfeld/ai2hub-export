@@ -2,9 +2,9 @@
 title: "ponytail"
 type: "skill"
 tags: ["kit","skill","ponytail","be lazy","lazy mode","simplest solution","minimal solution","yagni"]
-model_hint: null
+model_hint: "claude-haiku-5-5"
 author: "Lior Feldman"
-updated_at: "2026-10-26T19:55:11.577412+00:00"
+updated_at: "2026-12-17T07:50:30.715007+00:00"
 id: "50af55e7-4bf9-4f29-b742-7c51330c5daf"
 ---
 

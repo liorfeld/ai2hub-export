@@ -2,9 +2,9 @@
 title: "instincts"
 type: "skill"
 tags: ["kit","skill","instinct","instincts","אינסטינקט","כלל מותנה","תזכור שכש","learned rule"]
-model_hint: null
+model_hint: "claude-sonnet-5-5"
 author: "Lior Feldman"
-updated_at: "2026-10-26T19:55:11.577412+00:00"
+updated_at: "2026-12-17T07:11:36.875533+00:00"
 id: "da04bca2-2a5a-4ba8-8506-ad81da296008"
 ---
 

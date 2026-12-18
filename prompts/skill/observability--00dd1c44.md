@@ -2,9 +2,9 @@
 title: "observability"
 type: "skill"
 tags: ["kit","skill","slo","sli","observability","monitoring design","alert fatigue","burn rate"]
-model_hint: null
+model_hint: "claude-opus-5-5"
 author: "Lior Feldman"
-updated_at: "2026-10-26T19:55:11.577412+00:00"
+updated_at: "2026-12-17T07:32:46.671148+00:00"
 id: "00dd1c44-d2fe-4868-9de3-f1870b6235dd"
 ---
 

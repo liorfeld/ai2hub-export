@@ -2,9 +2,9 @@
 title: "agentmemory"
 type: "skill"
 tags: ["kit","skill","agentmemory","agent memory","ריבוי זיכרון","multi memory","persistent memory","local memory"]
-model_hint: null
+model_hint: "claude-sonnet-5-5"
 author: "Lior Feldman"
-updated_at: "2026-10-26T19:55:11.577412+00:00"
+updated_at: "2026-12-17T08:07:55.397764+00:00"
 id: "3bb88800-10cf-4fcb-9684-9d24a059ea11"
 ---
 

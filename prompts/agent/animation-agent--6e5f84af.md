@@ -2,9 +2,9 @@
 title: "Animation Agent"
 type: "agent"
 tags: ["kit","agent","use client","animations"]
-model_hint: "claude-sonnet-4-6"
+model_hint: "claude-sonnet-5-5"
 author: "Lior Feldman"
-updated_at: "2026-10-26T19:55:11.577412+00:00"
+updated_at: "2026-12-17T07:33:20.147009+00:00"
 id: "6e5f84af-8c90-441c-aacc-67b1ab8edd22"
 ---
 

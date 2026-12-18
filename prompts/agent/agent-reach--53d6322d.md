@@ -2,9 +2,9 @@
 title: "agent-reach"
 type: "agent"
 tags: ["kit","agent","agent-reach","read twitter","read reddit","youtube transcript","monitor rss","social reading"]
-model_hint: "claude-sonnet-4-6"
+model_hint: "claude-sonnet-5-5"
 author: "Lior Feldman"
-updated_at: "2026-10-26T19:55:11.577412+00:00"
+updated_at: "2026-12-17T07:31:31.907223+00:00"
 id: "53d6322d-ee70-4d88-80ef-e044142df36e"
 ---
 

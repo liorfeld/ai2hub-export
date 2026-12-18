@@ -2,9 +2,9 @@
 title: "grok"
 type: "skill"
 tags: ["kit","skill","grok","grok cli","grok 4.6","xai","x.ai","grok build"]
-model_hint: null
+model_hint: "grok-4.6"
 author: "Lior Feldman"
-updated_at: "2026-10-26T19:55:11.577412+00:00"
+updated_at: "2026-12-17T07:05:27.522324+00:00"
 id: "1fc49d60-da8c-4102-85c3-5feea544257c"
 ---
 

@@ -2,9 +2,9 @@
 title: "konvert"
 type: "agent"
 tags: ["kit","agent","konvert","ad research","competitor ads","winning ads","swipe file","hooks"]
-model_hint: "claude-sonnet-4-6"
+model_hint: "claude-sonnet-5-5"
 author: "Lior Feldman"
-updated_at: "2026-10-26T19:55:11.577412+00:00"
+updated_at: "2026-12-17T07:38:28.885931+00:00"
 id: "3f40210d-d029-4365-9a52-ea9438c24922"
 ---
 

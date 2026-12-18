@@ -2,9 +2,9 @@
 title: "incident-commander"
 type: "skill"
 tags: ["kit","skill","production down","service outage","incident response","post-mortem","pir","what happened"]
-model_hint: null
+model_hint: "claude-opus-5-5"
 author: "Lior Feldman"
-updated_at: "2026-10-26T19:55:11.577412+00:00"
+updated_at: "2026-12-17T08:20:36.822227+00:00"
 id: "73667a2a-57be-46dc-9bf2-095d95d63b71"
 ---
 

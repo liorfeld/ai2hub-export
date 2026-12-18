@@ -2,9 +2,9 @@
 title: "Hermes Dashboard"
 type: "agent"
 tags: ["kit","agent","hermes","dashboard"]
-model_hint: "claude-sonnet-4-6"
+model_hint: "claude-sonnet-5-5"
 author: "Lior Feldman"
-updated_at: "2026-10-26T19:55:11.577412+00:00"
+updated_at: "2026-12-17T07:28:55.582346+00:00"
 id: "754fb8bf-3b4d-4ce1-b148-5ea5e6054737"
 ---
 

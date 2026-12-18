@@ -2,9 +2,9 @@
 title: "Remotion Agent"
 type: "agent"
 tags: ["kit","agent","remotion"]
-model_hint: "claude-sonnet-4-6"
+model_hint: "claude-sonnet-5-5"
 author: "Lior Feldman"
-updated_at: "2026-10-26T19:55:11.577412+00:00"
+updated_at: "2026-12-17T07:38:42.578771+00:00"
 id: "525ae6dc-79d5-4bd7-855e-0abb0274db7f"
 ---
 

@@ -2,9 +2,9 @@
 title: "scale"
 type: "skill"
 tags: ["kit","skill","scale","model scale","which model","model routing","grok","openrouter"]
-model_hint: null
+model_hint: "claude-fable-5"
 author: "Lior Feldman"
-updated_at: "2026-10-26T19:55:11.577412+00:00"
+updated_at: "2026-12-17T07:38:12.283259+00:00"
 id: "af7e8785-0f02-44f6-97f3-273a51e8883d"
 ---
 

@@ -2,9 +2,9 @@
 title: "graphify"
 type: "skill"
 tags: ["kit","skill","graphify","graphrag","knowledge graph code","code+docs graph","leiden communities","pr impact graph"]
-model_hint: null
+model_hint: "claude-sonnet-5-5"
 author: "Lior Feldman"
-updated_at: "2026-10-26T19:55:11.577412+00:00"
+updated_at: "2026-12-17T08:13:24.017669+00:00"
 id: "c9a0c950-15da-4a56-a507-4624d7d4674d"
 ---
 

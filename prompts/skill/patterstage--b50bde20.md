@@ -2,9 +2,9 @@
 title: "patterstage"
 type: "skill"
 tags: ["kit","skill","patterstage","control hub","hermes control hub","daniel-parke","hermes command center","hermes gui"]
-model_hint: null
+model_hint: "claude-sonnet-5-5"
 author: "Lior Feldman"
-updated_at: "2026-10-26T19:55:11.577412+00:00"
+updated_at: "2026-12-17T08:01:09.778416+00:00"
 id: "b50bde20-430b-4103-ad77-b928cc20ddb9"
 ---
 

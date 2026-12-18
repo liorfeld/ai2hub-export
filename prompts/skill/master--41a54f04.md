@@ -2,9 +2,9 @@
 title: "master"
 type: "skill"
 tags: ["kit","skill","create article","write article","generate content","master","כללי ברזל","orchestrator"]
-model_hint: null
+model_hint: "claude-opus-5-5"
 author: "Lior Feldman"
-updated_at: "2026-10-26T19:55:11.577412+00:00"
+updated_at: "2026-12-17T11:06:48.081212+00:00"
 id: "41a54f04-b5ee-458e-b31f-d8202af3140d"
 ---
 

@@ -2,9 +2,9 @@
 title: "mission-control"
 type: "skill"
 tags: ["kit","skill","mission control","mission-control","builderz","agent fleet dashboard","fleet ops console","dispatch tasks"]
-model_hint: null
+model_hint: "claude-sonnet-5-5"
 author: "Lior Feldman"
-updated_at: "2026-10-26T19:55:11.577412+00:00"
+updated_at: "2026-12-17T08:05:39.077874+00:00"
 id: "080fc9fe-b52d-4227-af89-51ba57452c6d"
 ---
 

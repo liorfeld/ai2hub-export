@@ -2,9 +2,9 @@
 title: "fullstack-il"
 type: "skill"
 tags: ["kit","skill"]
-model_hint: null
+model_hint: "claude-sonnet-5-5"
 author: "Lior Feldman"
-updated_at: "2026-10-26T19:55:11.577412+00:00"
+updated_at: "2026-12-17T07:12:41.635449+00:00"
 id: "8ae9398d-2609-4050-acd0-4c051d26a6ca"
 ---
 

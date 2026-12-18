@@ -2,9 +2,9 @@
 title: "content-sop"
 type: "agent"
 tags: ["kit","agent","content sop","הנחיות תוכן","guidelines table","כללי מאמר","יצירת מאמר","seo checklist"]
-model_hint: "claude-sonnet-4-6"
+model_hint: "claude-sonnet-5-5"
 author: "Lior Feldman"
-updated_at: "2026-10-26T19:55:11.577412+00:00"
+updated_at: "2026-12-17T07:24:50.989879+00:00"
 id: "f7c3a7cb-be0d-48e1-bec6-6eb4494cc9a3"
 ---
 

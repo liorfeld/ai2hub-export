@@ -2,9 +2,9 @@
 title: "API Agent"
 type: "agent"
 tags: ["kit","agent","api"]
-model_hint: "claude-sonnet-4-6"
+model_hint: "claude-sonnet-5-5"
 author: "Lior Feldman"
-updated_at: "2026-10-26T19:55:11.577412+00:00"
+updated_at: "2026-12-17T07:48:59.289903+00:00"
 id: "ca6c13e8-a690-4aa9-9147-953c9e634b23"
 ---
 

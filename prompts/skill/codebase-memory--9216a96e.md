@@ -2,9 +2,9 @@
 title: "codebase-memory"
 type: "skill"
 tags: ["kit","skill","codebase memory","codebase-memory-mcp","code graph","call graph","index repository","impact analysis"]
-model_hint: null
+model_hint: "claude-sonnet-5-5"
 author: "Lior Feldman"
-updated_at: "2026-10-26T19:55:11.577412+00:00"
+updated_at: "2026-12-17T07:59:12.55737+00:00"
 id: "9216a96e-b6c1-4cf9-94b4-2b395f142f5f"
 ---
 

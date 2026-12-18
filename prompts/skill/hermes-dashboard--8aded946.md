@@ -2,9 +2,9 @@
 title: "hermes-dashboard"
 type: "skill"
 tags: ["kit","skill","hermes dashboard","hermes-dashboard","chrisryugj","hermes dashboard hub","hermes admin ui","hermes gateway dashboard"]
-model_hint: null
+model_hint: "claude-sonnet-5-5"
 author: "Lior Feldman"
-updated_at: "2026-10-26T19:55:11.577412+00:00"
+updated_at: "2026-12-17T06:56:10.831955+00:00"
 id: "8aded946-3420-4006-bc8b-598bbac6c0cd"
 ---
 

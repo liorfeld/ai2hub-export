@@ -2,9 +2,9 @@
 title: "dependency-auditor"
 type: "skill"
 tags: ["kit","skill","audit dependencies","check cve","license compliance","outdated packages","supply chain","npm audit"]
-model_hint: null
+model_hint: "claude-opus-5-5"
 author: "Lior Feldman"
-updated_at: "2026-10-26T19:55:11.577412+00:00"
+updated_at: "2026-12-17T06:50:45.034049+00:00"
 id: "146716c4-8c38-44a0-8842-0dd40c98a1e8"
 ---
 

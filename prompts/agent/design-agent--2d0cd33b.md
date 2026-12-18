@@ -2,9 +2,9 @@
 title: "Design Agent"
 type: "agent"
 tags: ["kit","agent","design"]
-model_hint: "claude-sonnet-4-6"
+model_hint: "claude-sonnet-5-5"
 author: "Lior Feldman"
-updated_at: "2026-10-26T19:55:11.577412+00:00"
+updated_at: "2026-12-17T07:36:41.352271+00:00"
 id: "2d0cd33b-53bb-45d9-a70e-c6753ca792aa"
 ---
 

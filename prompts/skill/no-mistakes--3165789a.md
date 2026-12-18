@@ -2,9 +2,9 @@
 title: "no-mistakes"
 type: "skill"
 tags: ["kit","skill","no-mistakes","no mistakes","pre-push gate","push quality gate","clean pr gate","git proxy review"]
-model_hint: null
+model_hint: "claude-sonnet-5-5"
 author: "Lior Feldman"
-updated_at: "2026-10-26T19:55:11.577412+00:00"
+updated_at: "2026-12-17T08:14:04.546678+00:00"
 id: "3165789a-89eb-4ab3-bbdd-d3f426313b6d"
 ---
 

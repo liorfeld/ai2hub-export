@@ -2,9 +2,9 @@
 title: "מעיצוב --> אל עמוד נחיתה"
 type: "prompt"
 tags: ["עיצוב","קלוד-דיזיין","דף-נחיתה"]
-model_hint: null
+model_hint: "claude-sonnet-5-5"
 author: "יעל אלימלך"
-updated_at: "2026-11-18T03:23:11.881514+00:00"
+updated_at: "2026-12-17T11:11:18.543068+00:00"
 id: "ad2ac38f-dab6-4be8-8b89-b9a34c2e3388"
 ---
 

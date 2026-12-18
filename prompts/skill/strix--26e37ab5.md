@@ -2,9 +2,9 @@
 title: "strix"
 type: "skill"
 tags: ["kit","skill","strix","pentest agent","autonomous pentest","ai security testing","exploit poc","owasp scan"]
-model_hint: null
+model_hint: "claude-opus-5-5"
 author: "Lior Feldman"
-updated_at: "2026-10-26T19:55:11.577412+00:00"
+updated_at: "2026-12-17T07:16:13.924021+00:00"
 id: "26e37ab5-9415-45a6-ac61-5be02887767e"
 ---
 

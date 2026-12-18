@@ -2,9 +2,9 @@
 title: "Ponytail"
 type: "agent"
 tags: ["kit","agent","ponytail"]
-model_hint: "claude-sonnet-4-6"
+model_hint: "claude-sonnet-5-5"
 author: "Lior Feldman"
-updated_at: "2026-10-26T19:55:11.577412+00:00"
+updated_at: "2026-12-17T07:39:43.407614+00:00"
 id: "a49a4db6-2414-4b6b-9604-c287b3938218"
 ---
 

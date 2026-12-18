@@ -2,9 +2,9 @@
 title: "webapp-testing"
 type: "skill"
 tags: ["kit","skill","test webapp","playwright test","browser automation","test running app","screenshot app","debug ui"]
-model_hint: null
+model_hint: "claude-sonnet-5-5"
 author: "Lior Feldman"
-updated_at: "2026-10-26T19:55:11.577412+00:00"
+updated_at: "2026-12-17T07:43:51.799246+00:00"
 id: "311222ff-5b7a-43b6-84e8-a1e5fef7b5ea"
 ---
 

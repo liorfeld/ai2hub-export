@@ -2,9 +2,9 @@
 title: "content-sop"
 type: "skill"
 tags: ["kit","skill","sop","הנחיות תוכן","guidelines","כללי מאמר","יצירת מאמר","content rules"]
-model_hint: null
+model_hint: "claude-sonnet-5-5"
 author: "Lior Feldman"
-updated_at: "2026-10-26T19:55:11.577412+00:00"
+updated_at: "2026-12-17T06:54:04.949367+00:00"
 id: "baecdd6f-0c2f-44a8-9ab5-15bbec6f5fef"
 ---
 

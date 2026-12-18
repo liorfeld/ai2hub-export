@@ -2,9 +2,9 @@
 title: "creative-direction"
 type: "skill"
 tags: ["kit","skill","create brand guide","lock voice","brand voice","creative direction","visual style guide","brand consistency"]
-model_hint: null
+model_hint: "claude-sonnet-5-5"
 author: "Lior Feldman"
-updated_at: "2026-10-26T19:55:11.577412+00:00"
+updated_at: "2026-12-17T06:42:45.401922+00:00"
 id: "298c9d27-320c-4e5f-8d76-9be0667c43c0"
 ---
 

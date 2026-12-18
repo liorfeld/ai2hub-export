@@ -2,9 +2,9 @@
 title: "keyboard-shortcuts"
 type: "skill"
 tags: ["kit","skill","keyboard shortcuts","hotkeys","shortcut system","tooltip","keyboard navigation","shortcuts dialog"]
-model_hint: null
+model_hint: "claude-sonnet-5-5"
 author: "Lior Feldman"
-updated_at: "2026-10-26T19:55:11.577412+00:00"
+updated_at: "2026-12-17T07:48:48.141045+00:00"
 id: "9e5ae332-32aa-44d4-8f76-4513c972f9f2"
 ---
 

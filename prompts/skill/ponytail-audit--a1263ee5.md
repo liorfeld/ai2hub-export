@@ -2,9 +2,9 @@
 title: "ponytail-audit"
 type: "skill"
 tags: ["kit","skill","ponytail audit","ponytail-audit","whole repo over-engineering","remove dependencies","סריקת ניפוח","ניקוי ריפו"]
-model_hint: null
+model_hint: "claude-opus-5-5"
 author: "Lior Feldman"
-updated_at: "2026-10-26T19:55:11.577412+00:00"
+updated_at: "2026-12-17T08:06:06.254714+00:00"
 id: "a1263ee5-bc1d-4cc6-ba15-fce3e417dedc"
 ---
 

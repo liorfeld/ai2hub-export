@@ -2,9 +2,9 @@
 title: "fs-dev"
 type: "agent"
 tags: ["kit","agent","hebrew","fullstack","dev"]
-model_hint: "claude-sonnet-4-6"
+model_hint: "claude-sonnet-5-5"
 author: "Lior Feldman"
-updated_at: "2026-10-26T19:55:11.577412+00:00"
+updated_at: "2026-12-17T07:42:24.436378+00:00"
 id: "fd181fc7-1697-43a9-9d9d-c48b070cefc4"
 ---
 

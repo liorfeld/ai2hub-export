@@ -2,9 +2,9 @@
 title: "cli-anything"
 type: "skill"
 tags: ["kit","skill","cli-anything","generate cli","agent-native cli","harness.md","software for agents","hkuds"]
-model_hint: null
+model_hint: "claude-opus-5-5"
 author: "Lior Feldman"
-updated_at: "2026-10-26T19:55:11.577412+00:00"
+updated_at: "2026-12-17T08:10:18.047531+00:00"
 id: "53b1296a-1a10-4881-95d0-808557f3007d"
 ---
 

@@ -2,9 +2,9 @@
 title: "flash-debug"
 type: "skill"
 tags: ["kit","skill","פלאש","הבזק","flash","fouc","flicker","קופץ"]
-model_hint: null
+model_hint: "claude-sonnet-5-5"
 author: "Lior Feldman"
-updated_at: "2026-10-26T19:55:11.577412+00:00"
+updated_at: "2026-12-17T07:59:37.18118+00:00"
 id: "7e23b8f2-3fc0-47ab-bd22-661ff0c01e86"
 ---
 

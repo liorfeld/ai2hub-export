@@ -2,9 +2,9 @@
 title: "supabase-oauth-nextjs"
 type: "skill"
 tags: ["kit","skill","supabase","oauth","nextjs"]
-model_hint: null
+model_hint: "claude-sonnet-5-5"
 author: "Lior Feldman"
-updated_at: "2026-10-26T19:55:11.577412+00:00"
+updated_at: "2026-12-17T11:09:01.899682+00:00"
 id: "8835a34d-0008-4a9c-9900-226e7846ec2b"
 ---
 

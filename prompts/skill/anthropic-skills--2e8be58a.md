@@ -2,9 +2,9 @@
 title: "anthropic-skills"
 type: "skill"
 tags: ["kit","skill","anthropic skills","mcp builder","skill creator","doc coauthoring","web artifact","webapp testing"]
-model_hint: null
+model_hint: "claude-sonnet-5-5"
 author: "Lior Feldman"
-updated_at: "2026-10-26T19:55:11.577412+00:00"
+updated_at: "2026-12-17T07:18:22.76373+00:00"
 id: "2e8be58a-5d75-4061-b662-b5b01168bcbf"
 ---
 

@@ -2,9 +2,9 @@
 title: "Clone Website Agent"
 type: "agent"
 tags: ["kit","agent","clone this website","בנה clone של","clone","website"]
-model_hint: "claude-sonnet-4-6"
+model_hint: "claude-opus-5-5"
 author: "Lior Feldman"
-updated_at: "2026-10-26T19:55:11.577412+00:00"
+updated_at: "2026-12-17T07:27:00.844629+00:00"
 id: "f28b11e4-cdee-40e4-bb0c-06ae10acf7ca"
 ---
 

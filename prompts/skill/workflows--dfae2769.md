@@ -2,9 +2,9 @@
 title: "workflows"
 type: "skill"
 tags: ["kit","skill","workflows"]
-model_hint: null
+model_hint: "claude-sonnet-5-5"
 author: "Lior Feldman"
-updated_at: "2026-10-26T19:55:11.577412+00:00"
+updated_at: "2026-12-17T06:52:18.393855+00:00"
 id: "dfae2769-16e2-4c2b-8302-e1489981814d"
 ---
 

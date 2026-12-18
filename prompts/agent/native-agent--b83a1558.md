@@ -2,9 +2,9 @@
 title: "Native Agent"
 type: "agent"
 tags: ["kit","agent","native"]
-model_hint: "claude-sonnet-4-6"
+model_hint: "claude-sonnet-5-5"
 author: "Lior Feldman"
-updated_at: "2026-10-26T19:55:11.577412+00:00"
+updated_at: "2026-12-17T07:38:58.198845+00:00"
 id: "b83a1558-1ac3-4775-ab50-cef41fe40cb6"
 ---
 

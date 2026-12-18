@@ -2,9 +2,9 @@
 title: "frontend-design"
 type: "skill"
 tags: ["kit","skill","frontend","design"]
-model_hint: null
+model_hint: "claude-sonnet-5-5"
 author: "Lior Feldman"
-updated_at: "2026-10-26T19:55:11.577412+00:00"
+updated_at: "2026-12-17T08:13:08.712084+00:00"
 id: "f3f7ad8d-5ce1-4a43-9995-79198fad33c2"
 ---
 

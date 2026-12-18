@@ -2,9 +2,9 @@
 title: "big-calendar"
 type: "skill"
 tags: ["kit","skill","big calendar","react-big-calendar","לוח שנה","calendar component","scheduling ui","event calendar"]
-model_hint: null
+model_hint: "claude-sonnet-5-5"
 author: "Lior Feldman"
-updated_at: "2026-10-26T19:55:11.577412+00:00"
+updated_at: "2026-12-17T08:09:43.394481+00:00"
 id: "e9afe00a-f745-4c7c-82f0-ae1f4fedb0fa"
 ---
 

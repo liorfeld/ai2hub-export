@@ -2,9 +2,9 @@
 title: "AgentMemory"
 type: "agent"
 tags: ["kit","agent","agentmemory"]
-model_hint: "claude-sonnet-4-6"
+model_hint: "claude-sonnet-5-5"
 author: "Lior Feldman"
-updated_at: "2026-10-26T19:55:11.577412+00:00"
+updated_at: "2026-12-17T07:32:23.700379+00:00"
 id: "aa4111ac-59aa-4fa2-81bc-2e3326c41161"
 ---
 

@@ -2,9 +2,9 @@
 title: "native"
 type: "skill"
 tags: ["kit","skill","native"]
-model_hint: null
+model_hint: "claude-sonnet-5-5"
 author: "Lior Feldman"
-updated_at: "2026-10-26T19:55:11.577412+00:00"
+updated_at: "2026-12-17T07:56:44.950956+00:00"
 id: "5f21511e-8264-456b-8514-b482e8b4d2f4"
 ---
 

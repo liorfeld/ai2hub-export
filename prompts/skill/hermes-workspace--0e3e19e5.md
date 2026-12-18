@@ -2,9 +2,9 @@
 title: "hermes-workspace"
 type: "skill"
 tags: ["kit","skill","hermes workspace","hermes-workspace","outsourc-e","hermes ui","hermes dashboard ui","agent swarm dashboard"]
-model_hint: null
+model_hint: "claude-sonnet-5-5"
 author: "Lior Feldman"
-updated_at: "2026-10-26T19:55:11.577412+00:00"
+updated_at: "2026-12-17T07:49:43.091062+00:00"
 id: "0e3e19e5-488a-41b4-9e9d-b9993c14e772"
 ---
 

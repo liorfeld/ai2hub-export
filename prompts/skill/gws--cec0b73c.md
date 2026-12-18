@@ -2,9 +2,9 @@
 title: "gws"
 type: "skill"
 tags: ["kit","skill","gmail","google calendar","calendar event","send email","schedule meeting","google workspace"]
-model_hint: null
+model_hint: "claude-sonnet-5-5"
 author: "Lior Feldman"
-updated_at: "2026-10-26T19:55:11.577412+00:00"
+updated_at: "2026-12-17T07:57:07.655347+00:00"
 id: "cec0b73c-6e11-460c-b437-abcb76bc4f7f"
 ---
 

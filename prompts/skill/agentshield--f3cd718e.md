@@ -2,9 +2,9 @@
 title: "agentshield"
 type: "skill"
 tags: ["kit","skill","agentshield","agent shield","סריקת אבטחה","scan claude config","security scan","audit config"]
-model_hint: null
+model_hint: "claude-opus-5-5"
 author: "Lior Feldman"
-updated_at: "2026-10-26T19:55:11.577412+00:00"
+updated_at: "2026-12-17T07:06:03.773636+00:00"
 id: "f3cd718e-3e72-41fb-8a32-062f26adc478"
 ---
 

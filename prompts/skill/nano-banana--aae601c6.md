@@ -2,9 +2,9 @@
 title: "nano-banana"
 type: "skill"
 tags: ["kit","skill","nano banana","nano-banana","gemini image","generate image","transparent png","transparent background"]
-model_hint: null
+model_hint: "claude-sonnet-5-5"
 author: "Lior Feldman"
-updated_at: "2026-10-26T19:55:11.577412+00:00"
+updated_at: "2026-12-17T11:05:07.438736+00:00"
 id: "aae601c6-7d31-4582-93df-da8141ef9d28"
 ---
 

@@ -2,9 +2,9 @@
 title: "docker-dev"
 type: "skill"
 tags: ["kit","skill","dockerfile","optimize image","reduce image size","container security","multi-stage build","docker-compose"]
-model_hint: null
+model_hint: "claude-sonnet-5-5"
 author: "Lior Feldman"
-updated_at: "2026-10-26T19:55:11.577412+00:00"
+updated_at: "2026-12-17T07:12:29.829924+00:00"
 id: "bf69a158-1e2e-42f8-ad8d-bbc0867609ff"
 ---
 

@@ -2,9 +2,9 @@
 title: "agent-zero"
 type: "skill"
 tags: ["kit","skill","agent zero","agent-zero","agent0ai","autonomous agent platform","deploy agent zero","a0"]
-model_hint: null
+model_hint: "claude-sonnet-5-5"
 author: "Lior Feldman"
-updated_at: "2026-10-26T19:55:11.577412+00:00"
+updated_at: "2026-12-17T08:07:24.041038+00:00"
 id: "8e2426e7-6da2-49de-bea4-dd2c60c2264d"
 ---
 

@@ -2,9 +2,9 @@
 title: "ponytail-review"
 type: "skill"
 tags: ["kit","skill","ponytail review","ponytail-review","review for over-engineering","delete-list","trim the diff","מה למחוק"]
-model_hint: null
+model_hint: "claude-sonnet-5-5"
 author: "Lior Feldman"
-updated_at: "2026-10-26T19:55:11.577412+00:00"
+updated_at: "2026-12-17T06:56:52.910279+00:00"
 id: "a7671812-0d26-41c9-b645-32de9daebc1d"
 ---
 

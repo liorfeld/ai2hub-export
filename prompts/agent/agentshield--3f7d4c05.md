@@ -2,9 +2,9 @@
 title: "agentshield"
 type: "agent"
 tags: ["kit","agent","agentshield","security scan","scan config","סריקת אבטחה","audit claude config","prompt injection scan"]
-model_hint: "claude-sonnet-4-6"
+model_hint: "claude-opus-5-5"
 author: "Lior Feldman"
-updated_at: "2026-10-26T19:55:11.577412+00:00"
+updated_at: "2026-12-17T07:33:02.327753+00:00"
 id: "3f7d4c05-6ef7-4504-bff1-9432ce2c4b22"
 ---
 

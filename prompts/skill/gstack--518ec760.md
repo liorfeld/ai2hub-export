@@ -2,9 +2,9 @@
 title: "gstack"
 type: "skill"
 tags: ["kit","skill","gstack","garry tan","virtual engineering team","autoplan","sprint workflow skills","צוות הנדסה וירטואלי"]
-model_hint: null
+model_hint: "claude-sonnet-5-5"
 author: "Lior Feldman"
-updated_at: "2026-10-26T19:55:11.577412+00:00"
+updated_at: "2026-12-17T08:05:52.789015+00:00"
 id: "518ec760-be95-4877-a43e-8bb6ad710ec8"
 ---
 

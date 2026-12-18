@@ -2,9 +2,9 @@
 title: "session-readiness"
 type: "skill"
 tags: ["kit","skill","permissions modal","first-run setup","device readiness","ask for camera/mic/gps/notifications","pwa install prompt","enable notifications"]
-model_hint: null
+model_hint: "claude-sonnet-5-5"
 author: "Lior Feldman"
-updated_at: "2026-10-26T19:55:11.577412+00:00"
+updated_at: "2026-12-17T07:50:07.412398+00:00"
 id: "6e49f313-d02d-42e5-836b-6aaf84e9b3c0"
 ---
 

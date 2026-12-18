@@ -2,9 +2,9 @@
 title: "Supabase CLI"
 type: "agent"
 tags: ["kit","agent","supabase","cli"]
-model_hint: "claude-sonnet-4-6"
+model_hint: "claude-sonnet-5-5"
 author: "Lior Feldman"
-updated_at: "2026-10-26T19:55:11.577412+00:00"
+updated_at: "2026-12-17T07:30:30.411193+00:00"
 id: "fc377473-c844-4557-8307-23894c565367"
 ---
 

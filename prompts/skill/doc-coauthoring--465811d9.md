@@ -2,9 +2,9 @@
 title: "doc-coauthoring"
 type: "skill"
 tags: ["kit","skill","write documentation","co-author doc","write proposal","technical spec","decision doc","write prd"]
-model_hint: null
+model_hint: "claude-sonnet-5-5"
 author: "Lior Feldman"
-updated_at: "2026-10-26T19:55:11.577412+00:00"
+updated_at: "2026-12-17T08:05:17.437494+00:00"
 id: "465811d9-690f-4016-b36f-29000eed37d5"
 ---
 

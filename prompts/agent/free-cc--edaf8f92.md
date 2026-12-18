@@ -2,9 +2,9 @@
 title: "free-cc"
 type: "agent"
 tags: ["kit","agent","free-claude-code","free cc","fcc","local model gateway","free","cc"]
-model_hint: "claude-sonnet-4-6"
+model_hint: "claude-opus-5-5"
 author: "Lior Feldman"
-updated_at: "2026-10-26T19:55:11.577412+00:00"
+updated_at: "2026-12-17T07:23:27.091506+00:00"
 id: "edaf8f92-9197-456e-bb14-2e4f0828541e"
 ---
 

@@ -2,9 +2,9 @@
 title: "remotion"
 type: "skill"
 tags: ["kit","skill","remotion"]
-model_hint: null
+model_hint: "claude-sonnet-5-5"
 author: "Lior Feldman"
-updated_at: "2026-10-26T19:55:11.577412+00:00"
+updated_at: "2026-12-17T07:17:35.393362+00:00"
 id: "19edce22-c8a5-4e5a-b068-2a2cc1900bc3"
 ---
 

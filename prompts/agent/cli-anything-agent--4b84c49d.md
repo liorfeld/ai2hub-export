@@ -2,9 +2,9 @@
 title: "CLI-Anything Agent"
 type: "agent"
 tags: ["kit","agent","cli","anything"]
-model_hint: "claude-sonnet-4-6"
+model_hint: "claude-opus-5-5"
 author: "Lior Feldman"
-updated_at: "2026-10-26T19:55:11.577412+00:00"
+updated_at: "2026-12-17T07:30:15.135217+00:00"
 id: "4b84c49d-e5e4-44d1-9aea-3d230683c15c"
 ---
 

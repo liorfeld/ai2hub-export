@@ -2,9 +2,9 @@
 title: "superpowers"
 type: "skill"
 tags: ["kit","skill","superpowers"]
-model_hint: null
+model_hint: "claude-sonnet-5-5"
 author: "Lior Feldman"
-updated_at: "2026-10-26T19:55:11.577412+00:00"
+updated_at: "2026-12-17T08:17:21.311979+00:00"
 id: "84264e67-d846-43be-be91-e6d731a93008"
 ---
 

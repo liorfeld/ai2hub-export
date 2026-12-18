@@ -2,9 +2,9 @@
 title: "codex"
 type: "skill"
 tags: ["kit","skill","codex","openai codex","omx","oh-my-codex","om","omd"]
-model_hint: null
+model_hint: "gpt-5.6-terra"
 author: "Lior Feldman"
-updated_at: "2026-10-26T19:55:11.577412+00:00"
+updated_at: "2026-12-17T08:10:38.739004+00:00"
 id: "864803fe-43dd-44fb-949d-633c49e58cab"
 ---
 

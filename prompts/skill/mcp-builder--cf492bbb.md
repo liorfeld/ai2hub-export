@@ -2,9 +2,9 @@
 title: "mcp-builder"
 type: "skill"
 tags: ["kit","skill","build mcp server","mcp integration","create mcp","mcp tool","fastmcp","modelcontextprotocol"]
-model_hint: null
+model_hint: "claude-sonnet-5-5"
 author: "Lior Feldman"
-updated_at: "2026-10-26T19:55:11.577412+00:00"
+updated_at: "2026-12-17T07:08:31.267813+00:00"
 id: "cf492bbb-c818-4895-96c3-1b6cb2f70345"
 ---
 

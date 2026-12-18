@@ -2,9 +2,9 @@
 title: "features"
 type: "skill"
 tags: ["kit","skill","features"]
-model_hint: null
+model_hint: "claude-sonnet-5-5"
 author: "Lior Feldman"
-updated_at: "2026-10-26T19:55:11.577412+00:00"
+updated_at: "2026-12-17T07:15:54.729549+00:00"
 id: "e7a0f771-68df-4162-96c3-7e4ef5ab000f"
 ---
 

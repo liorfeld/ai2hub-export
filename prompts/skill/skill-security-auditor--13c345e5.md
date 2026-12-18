@@ -2,9 +2,9 @@
 title: "skill-security-auditor"
 type: "skill"
 tags: ["kit","skill","audit this skill","scan skill","skill security check","security","auditor"]
-model_hint: null
+model_hint: "claude-opus-5-5"
 author: "Lior Feldman"
-updated_at: "2026-10-26T19:55:11.577412+00:00"
+updated_at: "2026-12-17T07:20:07.162079+00:00"
 id: "13c345e5-a864-4093-8933-83cedad89f79"
 ---
 

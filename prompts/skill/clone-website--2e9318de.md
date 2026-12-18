@@ -2,9 +2,9 @@
 title: "clone-website"
 type: "skill"
 tags: ["kit","skill","clone","website"]
-model_hint: null
+model_hint: "claude-sonnet-5-5"
 author: "Lior Feldman"
-updated_at: "2026-10-26T19:55:11.577412+00:00"
+updated_at: "2026-12-17T07:55:28.056452+00:00"
 id: "2e9318de-8ddd-486f-943b-cfe13d904616"
 ---
 

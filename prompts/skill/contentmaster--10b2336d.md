@@ -2,9 +2,9 @@
 title: "contentmaster"
 type: "skill"
 tags: ["kit","skill","create article","write article","generate content","content from url","blog post","affiliate article"]
-model_hint: null
+model_hint: "claude-sonnet-5-5"
 author: "Lior Feldman"
-updated_at: "2026-10-26T19:55:11.577412+00:00"
+updated_at: "2026-12-17T06:49:10.747532+00:00"
 id: "10b2336d-8079-4571-afd9-8530bfce58cb"
 ---
 

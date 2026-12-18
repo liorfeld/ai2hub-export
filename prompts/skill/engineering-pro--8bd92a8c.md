@@ -2,9 +2,9 @@
 title: "engineering-pro"
 type: "skill"
 tags: ["kit","skill","engineering pro","engineering quality","production reliability","security audit","incident","observability"]
-model_hint: null
+model_hint: "claude-opus-5-5"
 author: "Lior Feldman"
-updated_at: "2026-10-26T19:55:11.577412+00:00"
+updated_at: "2026-12-17T07:55:52.184496+00:00"
 id: "8bd92a8c-055c-4caf-a16c-19789e3ce2e3"
 ---
 

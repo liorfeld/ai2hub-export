@@ -2,9 +2,9 @@
 title: "figma"
 type: "skill"
 tags: ["kit","skill","figma"]
-model_hint: null
+model_hint: "claude-sonnet-5-5"
 author: "Lior Feldman"
-updated_at: "2026-10-26T19:55:11.577412+00:00"
+updated_at: "2026-12-17T06:50:21.86615+00:00"
 id: "60cd0596-88a0-4234-ac73-2d5b1c5c0568"
 ---
 

@@ -2,9 +2,9 @@
 title: "kanban"
 type: "skill"
 tags: ["kit","skill","kanban","קנבן","לוח שיבוץ","לוח משימות","dnd-kit","גרירת כרטיסים"]
-model_hint: null
+model_hint: "claude-sonnet-5-5"
 author: "Lior Feldman"
-updated_at: "2026-10-26T19:55:11.577412+00:00"
+updated_at: "2026-12-17T11:07:47.204441+00:00"
 id: "12b0dfba-0dcd-4a84-a5c4-a67db40c248c"
 ---
 

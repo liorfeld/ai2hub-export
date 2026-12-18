@@ -2,9 +2,9 @@
 title: "code-reviewer"
 type: "skill"
 tags: ["kit","skill","review code","code review","check code quality","audit code","code smell","refactor review"]
-model_hint: null
+model_hint: "claude-opus-5-5"
 author: "Lior Feldman"
-updated_at: "2026-10-26T19:55:11.577412+00:00"
+updated_at: "2026-12-17T07:36:24.684044+00:00"
 id: "c7071b91-5ac1-490d-90a9-7eb3dbc9b0f6"
 ---
 

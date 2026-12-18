@@ -2,9 +2,9 @@
 title: "excalidraw"
 type: "skill"
 tags: ["kit","skill","create diagram","architecture diagram","draw system","excalidraw","visualize architecture","sequence diagram"]
-model_hint: null
+model_hint: "claude-sonnet-5-5"
 author: "Lior Feldman"
-updated_at: "2026-10-26T19:55:11.577412+00:00"
+updated_at: "2026-12-17T07:57:31.82113+00:00"
 id: "63f46336-d344-43b5-9ba2-ffc62ad4a96b"
 ---
 

@@ -2,9 +2,9 @@
 title: "api"
 type: "skill"
 tags: ["kit","skill","api"]
-model_hint: null
+model_hint: "claude-sonnet-5-5"
 author: "Lior Feldman"
-updated_at: "2026-10-26T19:55:11.577412+00:00"
+updated_at: "2026-12-17T07:01:56.269632+00:00"
 id: "363e6ebd-4cad-4396-a795-f725c2c523b4"
 ---
 

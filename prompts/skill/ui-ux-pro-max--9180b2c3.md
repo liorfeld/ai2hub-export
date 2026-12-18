@@ -2,9 +2,9 @@
 title: "ui-ux-pro-max"
 type: "skill"
 tags: ["kit","skill","ui","ux","pro","max"]
-model_hint: null
+model_hint: "claude-opus-5-5"
 author: "Lior Feldman"
-updated_at: "2026-10-26T19:55:11.577412+00:00"
+updated_at: "2026-12-17T07:44:19.290741+00:00"
 id: "9180b2c3-7702-43ab-8832-5b0c80c31c7a"
 ---
 

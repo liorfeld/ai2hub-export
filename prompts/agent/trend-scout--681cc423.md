@@ -2,9 +2,9 @@
 title: "Trend Scout"
 type: "agent"
 tags: ["kit","agent","trend-scout","trends digest","trending repos","trendshift","github trending","daily repo report"]
-model_hint: "claude-sonnet-4-6"
+model_hint: "claude-sonnet-5-5"
 author: "Lior Feldman"
-updated_at: "2026-10-26T19:55:11.577412+00:00"
+updated_at: "2026-12-17T07:40:42.261842+00:00"
 id: "681cc423-77c2-4f76-aed8-dde58cd5c141"
 ---
 

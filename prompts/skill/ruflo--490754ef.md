@@ -2,9 +2,9 @@
 title: "ruflo"
 type: "skill"
 tags: ["kit","skill","ruflo","claude-flow","dual-mode","swarm","orchestrate agents","parallel agents מתקדם"]
-model_hint: null
+model_hint: "claude-sonnet-5-5"
 author: "Lior Feldman"
-updated_at: "2026-10-26T19:55:11.577412+00:00"
+updated_at: "2026-12-17T08:16:30.892719+00:00"
 id: "490754ef-5c9e-4b3c-852c-35bdee2dcf28"
 ---
 

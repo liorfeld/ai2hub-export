@@ -2,9 +2,9 @@
 title: "skill-creator"
 type: "skill"
 tags: ["kit","skill","create new skill","build skill","improve skill","eval skill","benchmark skill","skill quality"]
-model_hint: null
+model_hint: "claude-opus-5-5"
 author: "Lior Feldman"
-updated_at: "2026-10-26T19:55:11.577412+00:00"
+updated_at: "2026-12-17T07:57:55.010806+00:00"
 id: "c1089141-bfca-4ef4-9dba-c61907608a01"
 ---
 

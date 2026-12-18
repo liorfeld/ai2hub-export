@@ -2,9 +2,9 @@
 title: "Agent Skills 2026"
 type: "agent"
 tags: ["kit","agent","review my code","code quality check","audit this function","create architecture diagram","draw system design","excalidraw"]
-model_hint: "claude-sonnet-4-6"
+model_hint: "claude-opus-5-5"
 author: "Lior Feldman"
-updated_at: "2026-10-26T19:55:11.577412+00:00"
+updated_at: "2026-12-17T07:31:46.63001+00:00"
 id: "ae54738e-15d2-4645-8aeb-bb319b0f6b0c"
 ---
 

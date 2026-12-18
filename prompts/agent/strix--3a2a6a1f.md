@@ -2,9 +2,9 @@
 title: "Strix"
 type: "agent"
 tags: ["kit","agent","strix","autonomous pentest","ai security testing","exploit poc","owasp scan","vulnerability agent"]
-model_hint: "claude-sonnet-4-6"
+model_hint: "claude-opus-5-5"
 author: "Lior Feldman"
-updated_at: "2026-10-26T19:55:11.577412+00:00"
+updated_at: "2026-12-17T07:40:10.681436+00:00"
 id: "3a2a6a1f-d546-4228-8721-92ac7e240452"
 ---
 

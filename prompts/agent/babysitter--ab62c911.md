@@ -2,9 +2,9 @@
 title: "Babysitter"
 type: "agent"
 tags: ["kit","agent","babysitter"]
-model_hint: "claude-sonnet-4-6"
+model_hint: "claude-opus-5-5"
 author: "Lior Feldman"
-updated_at: "2026-10-26T19:55:11.577412+00:00"
+updated_at: "2026-12-17T07:31:02.477128+00:00"
 id: "ab62c911-944f-44b3-8502-b725460715d8"
 ---
 

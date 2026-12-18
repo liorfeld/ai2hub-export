@@ -4,7 +4,7 @@ type: "agent"
 tags: ["kit","agent","ruflo","dual-mode","claude-flow","הפעל swarm","orchestrate","claude + codex"]
 model_hint: "opus"
 author: "Lior Feldman"
-updated_at: "2026-10-26T19:55:11.577412+00:00"
+updated_at: "2026-12-17T07:59:55.428518+00:00"
 id: "b7f38946-d5dc-4c86-955f-1945c5bdeadd"
 ---
 

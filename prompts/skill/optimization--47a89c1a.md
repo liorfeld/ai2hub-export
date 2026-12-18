@@ -2,9 +2,9 @@
 title: "optimization"
 type: "skill"
 tags: ["kit","skill","optimization"]
-model_hint: null
+model_hint: "claude-sonnet-5-5"
 author: "Lior Feldman"
-updated_at: "2026-10-26T19:55:11.577412+00:00"
+updated_at: "2026-12-17T08:15:48.74178+00:00"
 id: "47a89c1a-b4ca-4485-88ae-f083634dc471"
 ---
 

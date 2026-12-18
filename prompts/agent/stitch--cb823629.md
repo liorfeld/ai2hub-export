@@ -2,9 +2,9 @@
 title: "stitch"
 type: "agent"
 tags: ["kit","agent","stitch","סטיץ","design-md","stitch-loop","enhance-prompt","react-components"]
-model_hint: "claude-sonnet-4-6"
+model_hint: "claude-sonnet-5-5"
 author: "Lior Feldman"
-updated_at: "2026-10-26T19:55:11.577412+00:00"
+updated_at: "2026-12-17T07:40:29.621883+00:00"
 id: "cb823629-9561-4bb1-bff5-234c7dac84dc"
 ---
 

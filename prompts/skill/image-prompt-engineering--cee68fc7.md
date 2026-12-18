@@ -2,9 +2,9 @@
 title: "image-prompt-engineering"
 type: "skill"
 tags: ["kit","skill","image prompt","ideogram prompt","flux prompt","ad image prompt","creative prompt","image"]
-model_hint: null
+model_hint: "claude-sonnet-5-5"
 author: "Lior Feldman"
-updated_at: "2026-10-26T19:55:11.577412+00:00"
+updated_at: "2026-12-17T07:54:57.876663+00:00"
 id: "cee68fc7-2fd3-4314-9bba-c8e1baf4460e"
 ---
 

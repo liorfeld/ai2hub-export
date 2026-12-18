@@ -2,9 +2,9 @@
 title: "parallel-strategy"
 type: "skill"
 tags: ["kit","skill","parallel","strategy"]
-model_hint: null
+model_hint: "claude-opus-5-5"
 author: "Lior Feldman"
-updated_at: "2026-10-26T19:55:11.577412+00:00"
+updated_at: "2026-12-17T08:00:46.74987+00:00"
 id: "8e871a3e-2a7b-4c23-a174-fb0f69e4dacb"
 ---
 

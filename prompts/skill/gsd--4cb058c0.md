@@ -2,9 +2,9 @@
 title: "gsd"
 type: "skill"
 tags: ["kit","skill","gsd"]
-model_hint: null
+model_hint: "claude-opus-5-5"
 author: "Lior Feldman"
-updated_at: "2026-10-26T19:55:11.577412+00:00"
+updated_at: "2026-12-17T08:13:47.776305+00:00"
 id: "4cb058c0-a771-4a2c-ae84-5931f1add182"
 ---
 

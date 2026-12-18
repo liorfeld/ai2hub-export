@@ -2,9 +2,9 @@
 title: "QA Agent"
 type: "agent"
 tags: ["kit","agent","בדוק","test","qa","בדיקות","bug hunt","סרוק את האתר"]
-model_hint: "claude-sonnet-4-6"
+model_hint: "claude-sonnet-5-5"
 author: "Lior Feldman"
-updated_at: "2026-10-26T19:55:11.577412+00:00"
+updated_at: "2026-12-17T07:45:29.916212+00:00"
 id: "b7d43b96-11f0-422d-88b6-b94ec2a3803c"
 ---
 

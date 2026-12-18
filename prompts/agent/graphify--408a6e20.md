@@ -2,9 +2,9 @@
 title: "Graphify"
 type: "agent"
 tags: ["kit","agent","graphify","graphrag","knowledge graph code","code+docs graph","pr impact graph","graph.json mcp"]
-model_hint: "claude-sonnet-4-6"
+model_hint: "claude-sonnet-5-5"
 author: "Lior Feldman"
-updated_at: "2026-10-26T19:55:11.577412+00:00"
+updated_at: "2026-12-17T07:29:23.477554+00:00"
 id: "408a6e20-f0fe-407b-8958-31623101a74c"
 ---
 

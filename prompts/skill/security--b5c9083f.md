@@ -2,9 +2,9 @@
 title: "security"
 type: "skill"
 tags: ["kit","skill","security"]
-model_hint: null
+model_hint: "claude-opus-5-5"
 author: "Lior Feldman"
-updated_at: "2026-10-26T19:55:11.577412+00:00"
+updated_at: "2026-12-17T07:45:17.763147+00:00"
 id: "b5c9083f-e89c-4a82-b2cf-3ceab3a90a74"
 ---
 

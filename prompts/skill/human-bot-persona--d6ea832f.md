@@ -2,9 +2,9 @@
 title: "human bot persona"
 type: "skill"
 tags: ["kit","skill","human","bot","persona"]
-model_hint: null
+model_hint: "claude-sonnet-5-5"
 author: "Lior Feldman"
-updated_at: "2026-10-26T19:55:11.577412+00:00"
+updated_at: "2026-12-17T08:16:56.101426+00:00"
 id: "d6ea832f-e0aa-41eb-ac48-ee29329eb7d5"
 ---
 

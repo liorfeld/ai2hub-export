@@ -2,9 +2,9 @@
 title: "skillsmith"
 type: "agent"
 tags: ["kit","agent","skillsmith","skill discovery","find a skill","search skills","חיפוש skill","יש כבר skill"]
-model_hint: "claude-sonnet-4-6"
+model_hint: "claude-sonnet-5-5"
 author: "Lior Feldman"
-updated_at: "2026-10-26T19:55:11.577412+00:00"
+updated_at: "2026-12-17T07:39:26.553536+00:00"
 id: "236c83bc-7b34-42e2-9fc7-06ad534b6fdc"
 ---
 

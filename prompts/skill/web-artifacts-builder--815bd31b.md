@@ -2,9 +2,9 @@
 title: "web-artifacts-builder"
 type: "skill"
 tags: ["kit","skill","build artifact","web artifact","interactive html","shadcn artifact","react artifact","single html"]
-model_hint: null
+model_hint: "claude-sonnet-5-5"
 author: "Lior Feldman"
-updated_at: "2026-10-26T19:55:11.577412+00:00"
+updated_at: "2026-12-17T07:47:22.21943+00:00"
 id: "815bd31b-2c8c-4d56-9c74-16339b22d22e"
 ---
 

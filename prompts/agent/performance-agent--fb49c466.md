@@ -2,9 +2,9 @@
 title: "Performance Agent"
 type: "agent"
 tags: ["kit","agent","performance"]
-model_hint: "claude-sonnet-4-6"
+model_hint: "claude-sonnet-5-5"
 author: "Lior Feldman"
-updated_at: "2026-10-26T19:55:11.577412+00:00"
+updated_at: "2026-12-17T07:25:03.023671+00:00"
 id: "fb49c466-7c61-49e9-9575-a7118d05e031"
 ---
 

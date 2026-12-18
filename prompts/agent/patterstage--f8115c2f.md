@@ -2,9 +2,9 @@
 title: "Patterstage"
 type: "agent"
 tags: ["kit","agent","patterstage"]
-model_hint: "claude-sonnet-4-6"
+model_hint: "claude-sonnet-5-5"
 author: "Lior Feldman"
-updated_at: "2026-10-26T19:55:11.577412+00:00"
+updated_at: "2026-12-17T07:29:52.874201+00:00"
 id: "f8115c2f-c617-45ee-934c-34f35412d279"
 ---
 

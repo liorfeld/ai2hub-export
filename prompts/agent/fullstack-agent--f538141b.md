@@ -2,9 +2,9 @@
 title: "Fullstack Agent"
 type: "agent"
 tags: ["kit","agent","fullstack"]
-model_hint: "claude-sonnet-4-6"
+model_hint: "claude-opus-5-5"
 author: "Lior Feldman"
-updated_at: "2026-10-26T19:55:11.577412+00:00"
+updated_at: "2026-12-17T07:24:29.442575+00:00"
 id: "f538141b-f3c4-4d72-8b11-40bff0f7ba5b"
 ---
 

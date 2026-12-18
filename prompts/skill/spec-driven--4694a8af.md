@@ -2,9 +2,9 @@
 title: "spec-driven"
 type: "skill"
 tags: ["kit","skill","write spec first","define acceptance criteria","spec before code","feature requirements","fr","given/when/then"]
-model_hint: null
+model_hint: "claude-opus-5-5"
 author: "Lior Feldman"
-updated_at: "2026-10-26T19:55:11.577412+00:00"
+updated_at: "2026-12-17T06:49:46.503454+00:00"
 id: "4694a8af-02d3-4af5-bfd2-24b20868d120"
 ---
 

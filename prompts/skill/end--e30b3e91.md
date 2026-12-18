@@ -2,9 +2,9 @@
 title: "end"
 type: "skill"
 tags: ["kit","skill","end"]
-model_hint: null
+model_hint: "claude-sonnet-5-5"
 author: "Lior Feldman"
-updated_at: "2026-10-26T19:55:11.577412+00:00"
+updated_at: "2026-12-17T06:54:25.64423+00:00"
 id: "e30b3e91-7548-4d5f-b574-00aab0e4b35d"
 ---
 

@@ -2,9 +2,9 @@
 title: "Work The Queue"
 type: "agent"
 tags: ["kit","agent","work","the","queue"]
-model_hint: "claude-sonnet-4-6"
+model_hint: "claude-sonnet-5-5"
 author: "Lior Feldman"
-updated_at: "2026-10-26T19:55:11.577412+00:00"
+updated_at: "2026-12-17T07:41:33.722552+00:00"
 id: "1f3055bf-6abf-46d6-9d37-dbdaeb455ef0"
 ---
 

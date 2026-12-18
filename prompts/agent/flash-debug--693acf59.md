@@ -2,9 +2,9 @@
 title: "flash-debug"
 type: "agent"
 tags: ["kit","agent","פלאש","הבזק","flash","fouc","flicker","מהבהב"]
-model_hint: "claude-sonnet-4-6"
+model_hint: "claude-sonnet-5-5"
 author: "Lior Feldman"
-updated_at: "2026-10-26T19:55:11.577412+00:00"
+updated_at: "2026-12-17T07:27:43.490004+00:00"
 id: "693acf59-b8a6-4418-aa0f-6ec1d1367301"
 ---
 
